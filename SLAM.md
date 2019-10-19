@@ -8,3 +8,4 @@ For each file also write the public functions headers and briefly describe how e
 - Conglomerate point cloud into objects
 - Save objects onto map
 - Merge objects that we see twice into single objects on map and adjust position
+- Ignore points that are actually on the ground.

@@ -1,5 +1,10 @@
 Pathfinding receives data from SLAM and determines the most efficient route to the destination coordinates.
 
+Pathfinding is divided into three different subgroups:
+* Mapping: Receive SLAM data and construct a node-based representation of the world
+* Pathing: Using data from Mapping, determine most efficient route to target
+* Simulating: Represent data from both Mapping and Pathing visually
+
 ### Tasks
 Map:
 //get slam data

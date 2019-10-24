@@ -7,14 +7,14 @@ Pathfinding is divided into three different subgroups:
 
 ### Tasks
 Map:
-//get slam data
-//map object, map object contains nodes, nodes are coordinates that
-// have edges that connect them to 4 other nodes
-//build map method
-//update map,
-//  adding information about obstacles
-//  creating new nodes
-//  deleting old nodes?
+get slam data
+map object, map object contains nodes, nodes are coordinates that
+have edges that connect them to 4 other nodes
+build map method
+update map,
+  adding information about obstacles
+  creating new nodes
+  deleting old nodes?
 //  update current location
 
 Pather:

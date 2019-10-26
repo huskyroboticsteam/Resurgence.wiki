@@ -24,3 +24,10 @@ determine where to go based on current point and map
  determine where to go to get us closer to end goal
   using current location and node edges
 drive straight until detect object
+
+
+Pathing Algorithm description
+Drive towards target GPS Coordinate
+If see object from SLAM, 
+utilizing navigation algorithm to go around object
+continue driving to final destination while no object in sight

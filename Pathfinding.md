@@ -1,5 +1,16 @@
 Pathfinding receives data from SLAM and determines the most efficient route to the destination coordinates.
 
+
+this is the definition of Point henceforth:
+struct Point
+{
+    int x;
+    int y;
+    int id;
+}
+
+The Point representing robot location will have id = 0
+
 Pathfinding is divided into three different subgroups:
 * Mapping: Receive SLAM data and construct a node-based representation of the world
 * Pathing: Using data from Mapping, determine most efficient route to target
@@ -13,8 +24,6 @@ have edges that connect them to 4 other nodes
 build map method
 update map,
   adding information about obstacles
-  creating new nodes
-  deleting old nodes?
   update current location
 
 Pather:

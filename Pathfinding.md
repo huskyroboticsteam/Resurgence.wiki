@@ -10,10 +10,11 @@ struct Point
 }
 
 The Point representing robot location will have id = 0
+AR tags will have some other reserved IDs
 
 Pathfinding is divided into three different subgroups:
 * Mapping: Receive SLAM data and construct a node-based representation of the world
-* Pathing: Using data from Mapping, determine most efficient route to target
+* Pathing: Using data from Mapping and GPS coordinate input, determine most efficient route to target
 * Simulating: Represent data from both Mapping and Pathing visually
 
 ### Tasks
@@ -25,14 +26,18 @@ build map method
 update map,
   adding information about obstacles
   update current location
+When AR tags are found, they will be loaded into map and we will need to 
+determine end point relative to that
 
 Pather:
-updated map, end point, current location
-determine current target node
+Receive updated map, end point, current location
+determine current target node using input from GPS and map
 determine where to go based on current point and map
  determine where to go to get us closer to end goal
   using current location and node edges
-drive straight until detect object
+drive straight until goal is reached
+Activate AR team and run a searching routine
+When map updates with goalposts, drive to goal/through goal
 
 
 Pathing Algorithm description

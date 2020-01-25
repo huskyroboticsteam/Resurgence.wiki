@@ -2,12 +2,6 @@ Pathfinding receives data from SLAM and determines the most efficient route to t
 
 
 this is the definition of Point henceforth:
-struct Point
-{
-    int x;
-    int y;
-    int id;
-}
 
 The Point representing robot location will have id = 0
 AR tags will have some other reserved IDs

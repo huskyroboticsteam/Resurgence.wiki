@@ -44,3 +44,9 @@ Drive towards target GPS Coordinate
 If see object from SLAM, 
 utilizing navigation algorithm to go around object
 continue driving to final destination while no object in sight
+
+Compiling openCV stuff using g++:
+
+Windows: g++ \`pkg-config --cflags opencv\` graphics.cpp -o graphics \`pkg-config --libs opencv\`
+
+Mac: g++ \`pkg-config --cflags opencv4\` graphics.cpp -o graphics \`pkg-config --libs opencv4\` -std=c++14

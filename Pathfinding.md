@@ -4,8 +4,8 @@ Pathfinding receives data from SLAM and determines the most efficient route to t
 this is the definition of Point henceforth: 
 struct Point
 {
-    const float& x;
-    const float& y;
+    float x;
+    float y;
 };
 
 The Point representing robot location will have id = 0

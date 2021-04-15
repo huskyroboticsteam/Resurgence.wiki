@@ -10,11 +10,11 @@ Doxygen uses a syntax that is somewhat similar to Javadoc. To create a documenta
   comment text here
 */
 ```
-Doc comments are considered to be documenting the code that is directly below them. 
+Doc comments are considered to be documenting the code that is directly below them. Please document classes, functions, enums, and global constants. Preferably, doc comments should be in the header files; code that is in `.cpp` files should be considered private implementations. Please document things that only exist inside the `.cpp` files if it will help others understand the implementation later, but this documentation will not be picked up by Doxygen. It is also unnecessary to add doc comments in the `.cpp` file for things declared and documented in the header file.
 
-Preferably, doc comments should be in the header files; code that is in `.cpp` files should be considered private implementations. Please document things that only exist inside the `.cpp` files if it will help others understand the implementation later, but this documentation will not be picked up by Doxygen. It is also unnecessary to add doc comments in the `.cpp` file for things declared and documented in the header file.
+### Commands
 
-### Method Comments
-
-To document a method, add a doc comment above the method describing what it does. You should use the following special commands where appropriate:
+You should use the following special commands where appropriate. Note that they can begin with either `\` or `@`.
+* `@brief { brief description }` ([Doxygen Manual](https://www.doxygen.nl/manual/commands.html#cmdbrief)) - Gives a brief description of the thing being documented; this will be shown in lists of parameters and at the top of a documentation page for a class. If your documentation comment is longer than a sentence or two, please use this command on the first sentence and write the full documentation underneath. 
 * `@param '['dir']' <parameter-name> { parameter description }` ([Doxygen Manual](https://www.doxygen.nl/manual/commands.html#cmdparam)) - documents a method parameter. The `dir` can be `in`, `out`, or `in,out`, specifying the direction of the parameter (e.g. for output parameters you should use `out`). Most parameters will likely be `in` so the direction is optional; please make sure to specify it for an output parameter though.
+* `@return { description of the return value }` ([Doxygen Manual](https://www.doxygen.nl/manual/commands.html#cmdreturn)) - documents the return value. 

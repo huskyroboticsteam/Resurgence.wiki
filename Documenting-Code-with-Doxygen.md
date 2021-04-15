@@ -14,7 +14,7 @@ Doc comments are considered to be documenting the code that is directly below th
 
 ### Commands
 
-You should use the following special commands where appropriate. Note that they can begin with either `\` or `@`.
+You should use the following special commands where appropriate. Note that they can begin with either `\` or `@`; the Doxygen manual uses `\` but `@` might be nicer for those familiar with Javadoc.
 * `@brief { brief description }` ([Doxygen Manual](https://www.doxygen.nl/manual/commands.html#cmdbrief)) - Gives a brief description of the thing being documented; this will be shown in lists of parameters and at the top of a documentation page for a class. If your documentation comment is longer than a sentence or two, please use this command on the first sentence and write the full documentation underneath. 
 * `@param '['dir']' <parameter-name> { parameter description }` ([Doxygen Manual](https://www.doxygen.nl/manual/commands.html#cmdparam)) - documents a method parameter. The `dir` can be `in`, `out`, or `in,out`, specifying the direction of the parameter (e.g. for output parameters you should use `out`). Most parameters will likely be `in` so the direction is optional; please make sure to specify it for an output parameter though.
 * `@return { description of the return value }` ([Doxygen Manual](https://www.doxygen.nl/manual/commands.html#cmdreturn)) - documents a return value. 

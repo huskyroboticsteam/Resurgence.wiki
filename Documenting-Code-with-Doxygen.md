@@ -25,4 +25,17 @@ You should use the following special commands where appropriate. Note that they 
 ### Modules
 Modules are a way to group related code in the documentation. When you create a module, it will be given a separate page in the documentation that can be accessed from the front page, where you can optionally put more information describing the module. 
 
-We should have a module for every subdirectory of the `src` folder in the repository. To create a module, add a doc comment somewhere at the top of the "main" file in your subdirectory (any file will work if there isn't a clear idea of which one is the "main" one) and have it contain the `@defgroup <name> (group title)` command ([more info](https://www.doxygen.nl/manual/commands.html#cmddefgroup). The `<name>` parameter is an internal name for the module; please make this the same as the subdirectory name just to avoid confusion. 
+We should have a module for every subdirectory of the `src` folder in the repository. To create a module, add a doc comment somewhere at the top of the "main" file in your subdirectory (any file will work if there isn't a clear idea of which one is the "main" one) and have it contain the `@defgroup <name> (group title)` command ([more info](https://www.doxygen.nl/manual/commands.html#cmddefgroup). The `<name>` parameter is an internal name for the module; please make this the same as the subdirectory name just to avoid confusion. The `(group title)` parameter is the human readable name of the module, and will be shown in the generated documentation. You should only need one `@defgroup` per subdirectory. 
+
+To specify which module your functions/classes belong to, you can add
+```
+/**
+  @addtogroup <name>
+  @{
+*/
+```
+at the top of your file, and `/** @} */` at the end. Anything between the two will be considered to be part of the module. If you are in the file with the `@defgroup` command, you can just add `@{` to that doc comment instead of making a separate one with `@addtogroup`. 
+
+Alternatively, you can add `@ingroup <name>` to the doc comments for every member of the module, but this is pretty tedious so it's recommended to use the `@{`/`@}` method.
+
+For more details, please see the page [Grouping](https://www.doxygen.nl/manual/grouping.html) in the Doxygen manual.

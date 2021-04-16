@@ -34,10 +34,41 @@ To specify which module your functions/classes belong to, you can add
   @{
 */
 ```
-at the top of your file, and `/** @} */` at the end. Anything between the two will be considered to be part of the module. If you are in the file with the `@defgroup` command, you can just add `@{` to that doc comment instead of making a separate one with `@addtogroup`. 
-
-**Note**: There seems to be some weirdness with using the `@{`/`@}` commands around namespaces, so you should put the `@addtogroup` comment and its associated `@}` *inside* your namespace for the grouping to work correctly.
+at the beginning of your code, and `/** @} */` at the end. Anything between the two will be considered to be part of the module. If you are in the file with the `@defgroup` command, you can just add `@{` to that doc comment instead of making a separate one with `@addtogroup`. There is some weirdness with namespaces, so if you have a namespace for your module, make sure these doc comments go *inside* the curly braces for the namespace. 
 
 Alternatively, you can add `@ingroup <name>` to the doc comments for every member of the module, but this is pretty tedious so it's recommended to use the `@{`/`@}` method.
 
 For more details, please see the page [Grouping](https://www.doxygen.nl/manual/grouping.html) in the Doxygen manual.
+
+#### Example
+```c++
+/**
+  @defgroup group1 This is a module.
+  Optional description for this module here. It will go on the documentation page.
+*/
+
+namespace group1
+{
+/**
+  @addtogroup group1
+  @{
+*/
+
+/**
+  @brief Class 1.
+  This is an example class.
+*/
+class Class1
+{
+public:
+    /**
+      @brief method 1.
+      This is an example method.
+    */
+    void method1();
+};
+/** @} */
+// closes the module.
+
+} // namespace group1
+```

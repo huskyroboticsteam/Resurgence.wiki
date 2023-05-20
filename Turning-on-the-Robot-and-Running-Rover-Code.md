@@ -19,13 +19,13 @@ Touch the metal frame of the robot to ground yourself and prevent any static ele
 Push the red button on the Jetson closest to the Husky logo until some green lights come on then let go.
 
 ### Step 7: Connecting to the Jetson
-Attach the ethernet cable from the robot to your computer.  Run "ssh rover" in a terminal.  This may take a few attempts before it connects.  Type "nvidia" for the password once it successfully connects.
+Attach the ethernet cable from the robot to your computer.  Run ```ssh rover``` in a terminal.  This may take a few attempts before it connects.  Type ```nvidia``` for the password once it successfully connects.
 
 ### Step 8: Enabling CAN
-In the SSH connection, run "cd Resurgence" run "./enable_CAN_and_GPS" to enable CAN and GPS.  GPS errors are expected.
+In the SSH connection, run ```cd Resurgence``` and run ```./enable_CAN_and_GPS``` to enable CAN and GPS.  GPS errors are expected.
 
 ### Step 9: Running the Rover Code
-In the SSH connection, run "cd build && ./Rover" to start the rover code.
+In the SSH connection, run ```cd build && ./Rover``` to start the rover code.
 
 ### Step 10: Running the Mission Control
-In a new terminal, run "cd mission-control", then "git status" to check the current branch.  Make sure you are in the "main" branch; if not, run "git checkout main" to change branches.  If needed, run "git pull" to update the current code.  Run "npm run build && serve -s build" to begin the mission-control.
+In a new terminal, run ```cd mission-control```, then ```git status``` to check the current branch.  Make sure you are in the ```main``` branch; if not, run ```git checkout main``` to change branches.  If needed, run ```git pull``` to update the current code.  Run ```npm run build && serve -s build``` to run the Mission Control code.

@@ -25,7 +25,7 @@ Push the red button on the Jetson closest to the Husky logo until some green lig
 ### Step 1: Connecting to the Jetson
 Attach the ethernet cable from the robot to your computer.  Run ```ssh rover``` in a terminal.  This may take a few attempts before it connects.  Type ```nvidia``` for the password once it successfully connects.
 
-### Step 2: Enabling CAN
+### Step 2: Enabling CAN and GPS
 In the SSH connection, run ```cd Resurgence``` and run ```./enable_CAN_and_GPS``` to enable CAN and GPS.  GPS errors are expected.
 
 ### Step 3: Running the Rover Code

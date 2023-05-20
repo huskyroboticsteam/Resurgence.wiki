@@ -1,0 +1,31 @@
+# How to Turn on the Robot
+## With the Power Supply
+### Step 1: Connecting the power supply to the robot
+Connect the power cable to the robot.  It has two wires, black and red with a yellow tip.  This connects to a similar cable on the robot.
+
+### Step 2: Turning on the power supply
+Flip the switch at the face of the power supply so that that vertical line (|) is pushed down.  Once the power supply has powered on completely, tap the "Output" button so that the current voltage is displayed.  The voltage should be greater than 24 Volts but less than 29 Volts, preferably 25 Volts.
+
+### Step 3: Grounding yourself
+Touch the metal frame of the robot to ground yourself and prevent any static electricity from breaking the robot.
+### 
+### Step 4: Turning on the breaker
+On the left side of the robot, there is a black breaker with a small black lever protruding from the top of it.  Push that down so that it is flush with the breaker.  Power is now going to the robot and you should see some lights on the Jetson.
+
+### Step 5: Grounding yourself
+Touch the metal frame of the robot to ground yourself and prevent any static electricity from breaking the robot.
+
+### Step 6: Powering on the Jetson
+Push the red button on the Jetson closest to the Husky logo until some green lights come on then let go.
+
+### Step 7: Connecting to the Jetson
+Attach the ethernet cable from the robot to your computer.  Run "ssh rover" in a terminal.  This may take a few attempts before it connects.  Type "nvidia" for the password once it successfully connects.
+
+### Step 8: Enabling CAN
+In the SSH connection, run "cd Resurgence" run "./enable_CAN_and_GPS" to enable CAN and GPS.  GPS errors are expected.
+
+### Step 9: Running the Rover Code
+In the SSH connection, run "cd build && ./Rover" to start the rover code.
+
+### Step 10: Running the Mission Control
+In a new terminal, run "cd mission-control", then "git status" to check the current branch.  Make sure you are in the "main" branch; if not, run "git checkout main" to change branches.  If needed, run "git pull" to update the current code.  Run "npm run build && serve -s build" to begin the mission-control.

@@ -1,19 +1,69 @@
 # Jetson Configuration
 
-# Required Hardware
-* Nvidia Jetson TX2 (and included cables/power brick)
+# Jetson Orin Nano
+## Required Hardware
+- NVIDIA Jetson Orin NX
+- reComputer J401 Carrier Board
+- Heat sink/fan
+- External Monitor
+- Mouse+Keyboard
+- HDMI Cable
+- 9-19V DC 5A (Barrel Jack 5.5/2.5mm) Power Supply
+
+## Hardware Setup
+1. Attach the heat sink to the Jetson chip. Make sure you have the back bracket in place, and plug the fan in.
+2. Attach the chip to the carrier board
+	- Insert at a ~45 degree angle until it snaps into place
+	- Angle down until it is flush with the board
+	- Put in retaining screws
+
+## 1. Flashing
+- Follow these instructions: [Getting Started with reComputer J40/ J30 Series (J401 carrier board](https://wiki.seeedstudio.com/reComputer_J4012_Flash_Jetpack/)
+	- Use Jetpack version 5.1.1
+		- This may not matter, but that's the version the current Jetson is on
+	- For step 3, run `sudo tools/l4t_create_default_user.sh -u husky -p {ask lead} -a -n jetson-1 --accept-license`
+- There is a 2-pin jumper in the small brown cardboard box in the bag with the Jetson
+- NOTE: There’s some weird issues with the fan. This is how the first successful flash was performed:
+	- Start with the fan completely removed from the Jetson
+	- Run the flashing script
+	- Wait for Jetson to get past the `Waiting for target to boot-up...` stage
+	- Place the fan on top of the chip and plug it in
+	- After a successful flash, you can fully attach the fan without issue
+- If you did everything correctly, the Jetson should boot into Ubuntu 20.04 with the correct username, password, and hostname without any other setup needed
+## 2. SSH Key Setup
+- Generate an SSH key and associate it with the `husky-robotics` GitHub user
+	- See [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+## 3. Setting up Repositories
+- All of the following should be cloned into the `home` directory
+- Clone via SSH, **not** HTTPS
+	- Make sure step 2 has been completed to make this possible
+- Clone [Resurgence](https://github.com/huskyroboticsteam/Resurgence)
+	- Run `./rover-config/rover-config.sh`
+	- Set up, compile, and build code
+- Clone [ardupilot-driver](https://github.com/huskyroboticsteam/ardupilot-driver)
+	- Follow setup instructions in the `README`
+- Clone [science-cli](https://github.com/huskyroboticsteam/science-cli)
+	- Follow setup instructions in the `README`
+- Clone [scripts](https://github.com/huskyroboticsteam/scripts)
+	- Follow the "Rover Setup" section of the `README`
+
+
+# Jetson TX2
+
+## Required Hardware
+* NVIDIA Jetson TX2 (and included cables/power brick)
 * USB Hub
 * External Monitor
 * Mouse+Keyboard
 * HDMI Cable
 
-# Hardware Connection
+## Hardware Connection
 1. Connect mouse + keyboard to usb hub and connect usb hub to Jetson usb port
 2. Connect HDMI cable from external monitor to HDMI port on Jetson
     * USB and HDMI ports are next to each other
 3. Power on Jetson using red power button (read board to find)
 
-# Software
+## Software
 1. Ubuntu 18.04 should boot
     * When setting up Ubuntu
         * Your name: husky
@@ -34,10 +84,10 @@ lsb_release -a # Should see 20.04
 ```bash
 git clone https://github.com/huskyroboticsteam/Resugence
 ```
-6. Folow rover-config instructions [here](https://github.com/huskyroboticsteam/Resurgence/tree/master/rover-config)
+6. Follow rover-config instructions [here](https://github.com/huskyroboticsteam/Resurgence/tree/master/rover-config)
 7. Follow project setup instructions [here](https://github.com/huskyroboticsteam/Resurgence)
 
-# Troubleshooting
+## Troubleshooting
 
 1. Ubuntu 18.04 will prompt you to update to 20.04, it will then install all it needs and reboot. This then
    seems like the end of the setup but it usually does not update 20.04 and stays on 18.04. Run the updater to 20.04

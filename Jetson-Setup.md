@@ -30,23 +30,35 @@
 	- Place the fan on top of the chip and plug it in
 	- After a successful flash, you can fully attach the fan without issue
 - If you did everything correctly, the Jetson should boot into Ubuntu 20.04 with the correct username, password, and hostname without any other setup needed
+
 ## 2. SSH Key Setup
 - Generate an SSH key and associate it with the `husky-robotics` GitHub user
 	- See [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+
 ## 3. Setting up Repositories
 - All of the following should be cloned into the `home` directory
 - Clone via SSH, **not** HTTPS
 	- Make sure step 2 has been completed to make this possible
 - Clone [Resurgence](https://github.com/huskyroboticsteam/Resurgence)
-	- Run `./rover-config/rover-config.sh`
-	- Set up, compile, and build code
+```bash
+git clone git@github.com:huskyroboticsteam/Resurgence.git
+```
+Follow rover config info in `rover-config/rover-config.sh`, set up, compile, and build code
 - Clone [ardupilot-driver](https://github.com/huskyroboticsteam/ardupilot-driver)
-	- Follow setup instructions in the `README`
+```bash
+git clone git@github.com:huskyroboticsteam/ardupilot-driver.git
+```
+Follow setup instructions in the `README`
 - Clone [science-cli](https://github.com/huskyroboticsteam/science-cli)
-	- Follow setup instructions in the `README`
+```bash
+git clone git@github.com:huskyroboticsteam/science-cli.git
+```
+Follow setup instructions in the `README`
 - Clone [scripts](https://github.com/huskyroboticsteam/scripts)
-	- Follow the "Rover Setup" section of the `README`
-
+```bash
+git clone git@github.com:huskyroboticsteam/scripts.git
+```
+Follow the "Rover Setup" section of the `README`
 
 # Jetson TX2
 

@@ -16,7 +16,7 @@
 	- Put in retaining screws
 
 ## 1. Flashing
-- Follow these instructions: [Getting Started with reComputer J40/ J30 Series (J401 carrier board](https://wiki.seeedstudio.com/reComputer_J4012_Flash_Jetpack/)
+- Follow these instructions: [Getting Started with reComputer J40/J30 Series (J401 carrier board)](https://wiki.seeedstudio.com/reComputer_J4012_Flash_Jetpack/)
 	- Use Jetpack version 5.1.1
 		- This may not matter, but that's the version the current Jetson is on
 	- For step 3, run `sudo tools/l4t_create_default_user.sh -u husky -p {ask lead} -a -n jetson-1 --accept-license`

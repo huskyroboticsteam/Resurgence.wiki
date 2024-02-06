@@ -1,6 +1,4 @@
-# Jetson Configuration
-
-# Jetson Orin Nano
+# Jetson Orin NX Configuration
 ## Required Hardware
 - NVIDIA Jetson Orin NX
 - reComputer J401 Carrier Board
@@ -60,7 +58,7 @@ git clone git@github.com:huskyroboticsteam/scripts.git
 ```
 Follow the "Rover Setup" section of the `README`
 
-# Jetson TX2
+# Jetson TX2 Configuration
 
 ## Required Hardware
 * NVIDIA Jetson TX2 (and included cables/power brick)

@@ -33,6 +33,15 @@
 - Generate an SSH key and associate it with the `husky-robotics` GitHub user
 	- See [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
+Also, enable SSH:
+```bash
+sudo apt update
+sudo apt install openssh-client
+sudo apt install openssh-server
+sudo systemctl enable sshd
+sudo systemctl start sshd
+```
+
 ## 3. Setting up Repositories
 - All of the following should be cloned into the `home` directory
 - Clone via SSH, **not** HTTPS
@@ -41,7 +50,7 @@
 ```bash
 git clone git@github.com:huskyroboticsteam/Resurgence.git
 ```
-Follow rover config info in `rover-config/rover-config.sh`, set up, compile, and build code
+Follow rover config info in `/rover-config`, set up, compile, and build code
 - Clone [ardupilot-driver](https://github.com/huskyroboticsteam/ardupilot-driver)
 ```bash
 git clone git@github.com:huskyroboticsteam/ardupilot-driver.git

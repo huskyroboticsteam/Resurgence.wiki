@@ -17,13 +17,16 @@ Ground yourself again.  Push the red button on the Jetson closest to the Husky l
 
 # How to Connect to the Robot
 ### Step 1: Connecting to the Jetson
-Attach the ethernet cable from the robot to your computer.  Run ```ssh rover``` in a terminal.  This may take a few attempts before it connects.  Type ```nvidia``` for the password once it successfully connects.
+Attach the ethernet cable from the robot to your computer.  Run `ssh rover` in a terminal.  This may take a few attempts before it connects.  Type `nvidia` for the password once it successfully connects.
 
 ### Step 2: Enabling CAN and GPS
-In the SSH connection, run ```cd Resurgence``` and run ```./enable_CAN_and_GPS``` to enable CAN and GPS.  GPS errors are expected.
+In the SSH connection, run `cd Resurgence` and run `./enable_CAN_and_GPS` to enable CAN and GPS.  GPS errors are expected.
 
 ### Step 3: Running the Rover Code
-In the SSH connection, run ```cd build && make -j Rover``` to build the rover code.  Then run ```./Rover``` to start the rover code.
+In the SSH connection, run `cd build && make -j Rover` to build the rover code.  Then run `./Rover` to start the rover code.
 
 ### Step 4: Running the Mission Control
-In a new terminal, run ```cd mission-control```, then ```git status``` to check the current branch.  Make sure you are in the ```main``` branch; if not, run ```git checkout main``` to change branches.  If needed, run ```git pull``` to update the current code.  Run ```npm run build && serve -s build``` to run the Mission Control code.
+In a new terminal, run `cd mission-control`, then `git status` to check the current branch.  Make sure you are in the `main` branch; if not, run `git checkout main` to change branches.  If needed, run `git pull` to update the current code.  Run `npm run build && serve -s build` to run the Mission Control code.
+
+### Step 5: Displaying the Mission Control
+The after running the command, the console will display the URL to access the Mission Control.  Open that link in the Chromium.  The version we use is Chromium 123.  To install Chromium, run `sudo snap install chromium`.

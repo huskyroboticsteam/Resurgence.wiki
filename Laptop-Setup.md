@@ -36,6 +36,9 @@ Then, upload the public key to GitHub so that this computer can push:
 1. If needed, clone [the rover codebase](https://github.com/huskyroboticsteam/Resurgence) into the home directory and follow setup instructions. Make sure to clone using ssh!
 2. Clone [the mission control codebase](https://github.com/huskyroboticsteam/mission-control) into the home directory and follow setup instructions. Make sure to clone using ssh!
 
+### Installing Chromium
+The video streaming works best on Chromium 123. Install it using by running `sudo apt install chromium`.
+
 ### Development scripts
 
 > This section is incomplete. TODO: finish this! This should talk about a) the set_committer.sh script as well as the run scripts for mission control. These should be put in some central repo.

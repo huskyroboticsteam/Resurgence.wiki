@@ -29,4 +29,4 @@ In the SSH connection, run `cd build && make -j Rover` to build the rover code. 
 In a new terminal, run `cd mission-control`, then `git status` to check the current branch.  Make sure you are in the `main` branch; if not, run `git checkout main` to change branches.  If needed, run `git pull` to update the current code.  Run `npm run build && serve -s build` to run the Mission Control code.
 
 ### Step 5: Displaying the Mission Control
-The after running the command, the console will display the URL to access the Mission Control.  Open that link in the Chromium.  The version we use is Chromium 123.  To install Chromium, run `sudo snap install chromium`.
+The after running the command, the console will display the URL to access the Mission Control.  Open that link in the Chromium.

@@ -37,7 +37,7 @@ Then, upload the public key to GitHub so that this computer can push:
 2. Clone [the mission control codebase](https://github.com/huskyroboticsteam/mission-control) into the home directory and follow setup instructions. Make sure to clone using ssh!
 
 ### Installing Chromium
-The video streaming works best on Chromium 123. Install it using by running `sudo apt install chromium`.
+The video streaming works best on Chromium. Install it using by running `sudo apt install chromium`. It has been tested on version 123.
 
 ### Development scripts
 

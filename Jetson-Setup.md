@@ -101,10 +101,24 @@ lsb_release -a # Should see 20.04
 ```
 5. Clone Resurgence repository
 ```bash
-git clone https://github.com/huskyroboticsteam/Resugence
+git clone https://github.com/huskyroboticsteam/Resurgence
 ```
 6. Follow rover-config instructions [here](https://github.com/huskyroboticsteam/Resurgence/tree/master/rover-config)
 7. Follow project setup instructions [here](https://github.com/huskyroboticsteam/Resurgence)
+
+## Configure UART
+
+1. Add the user to the `dialout` group:
+```bash
+sudo usermod -aG dialout
+```
+2. Disable `nvgetty` service
+```bash
+systemctl stop nvgetty
+systemctl disable nvgetty
+udevadm trigger
+```
+3. Ensure you reboot before trying to use UART
 
 ## Troubleshooting
 

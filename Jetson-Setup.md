@@ -110,7 +110,7 @@ git clone https://github.com/huskyroboticsteam/Resurgence
 
 1. Add the user to the `dialout` group:
 ```bash
-sudo usermod -aG dialout
+sudo usermod -aG dialout husky
 ```
 2. Disable `nvgetty` service
 ```bash

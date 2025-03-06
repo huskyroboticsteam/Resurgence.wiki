@@ -41,4 +41,6 @@ The video streaming works best on Chromium. Install it using by running `sudo ap
 
 ### Development scripts
 
-> This section is incomplete. TODO: finish this! This should talk about a) the set_committer.sh script as well as the run scripts for mission control. These should be put in some central repo.
+You can clone the scripts we use by cloning [our script repo](https://github.com/huskyroboticsteam/scripts) and following the instructions for  Laptop Setup.
+
+> This section is incomplete. TODO: finish this! This should talk about a) the set_committer.sh script as well as the run scripts for mission control.

@@ -105,6 +105,7 @@ git clone https://github.com/huskyroboticsteam/Resurgence
 ```
 6. Follow rover-config instructions [here](https://github.com/huskyroboticsteam/Resurgence/tree/master/rover-config)
 7. Follow project setup instructions [here](https://github.com/huskyroboticsteam/Resurgence)
+8. Set up development scripts [here](https://github.com/huskyroboticsteam/scripts)
 
 ## Configure UART
 

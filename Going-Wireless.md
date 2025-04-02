@@ -8,6 +8,7 @@ How to set up a new Bullet:
 3. Go to setup.ubnt.com
 
 > Username: HuskyAntennaReceiver2025 / HuskyAntennaSender2025
+>
 > Password: huskerRubbot3
 
 4. Go to the **Wireless** section and set the _Antenna_ field to `Custom` and use 24 dBi.

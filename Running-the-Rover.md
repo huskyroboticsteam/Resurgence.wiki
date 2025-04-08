@@ -1,12 +1,22 @@
 # Quickstart
 ### Step 1: Connect to Jetson
-Attach the ethernet cable from the robot to your computer.  Run `ssh rover` in a terminal.  This may take a few attempts before it connects.  Type `nvidia` for the password once it successfully connects.
+Attach the ethernet cable from the robot (or the antenna's bullet through POE) to your computer.  Run `ssh rover` in a terminal.  This may take a few attempts before it connects.  Type `nvidia` for the password once it successfully connects.
 
 ### Step 2: Running the Rover Code
 Run `./rover.sh <periphery>` and substitute <periphery> for the mounted periphery (`arm|science`) or leave empty.
 
 ### Step 3: Running the Mission Control
 In a new terminal, run `./start_mission_control`. Click on the link labeled “Local” or open a browser and go to http://localhost:3000/.
+
+# Stopping the Rover
+### Step 1: Stopping Executuion
+Press `Ctrl + C` in both terminals to stop them.
+
+### Step 2: Shutting down the Jetson
+Run `sudo shutdown now` in a terminal. If it asks for the password, it's the same from before: `nvidia`
+
+### Step 3: Turning off the Rover
+Once the Jetson spins down and the green power light is no longer on, hit the main breaker on the Rover to cut power.
 
 # In-Depth Guide
 ### Step 1: Connect to Jetson

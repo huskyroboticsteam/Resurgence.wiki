@@ -29,6 +29,12 @@
 	- After a successful flash, you can fully attach the fan without issue
 - If you did everything correctly, the Jetson should boot into Ubuntu 20.04 with the correct username, password, and hostname without any other setup needed
 
+### 1.1. Configuration
+- Set user as `husky` or something similar
+- Set computer name as `jetson` or something similar
+- (!) Make sure to update SSH configs on laptops/scripts if necessary
+- Max APP partitioning is fine
+
 ## 2. SSH Key Setup
 - Generate an SSH key and associate it with the `husky-robotics` GitHub user
 	- See [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)

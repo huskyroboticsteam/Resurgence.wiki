@@ -6,7 +6,7 @@ Attach the ethernet cable from the robot (or the antenna's bullet through POE) t
 Run `./rover.sh <periphery>` and substitute <periphery> for the mounted periphery (`arm|science`) or leave empty.
 
 ### Step 3: Running the Mission Control
-In a new terminal, run `./start_mission_control`. Click on the link labeled “Local” or open a browser and go to http://localhost:3000/.
+In a new terminal, run `./start_mission_control.sh`. Click on the link labeled “Local” or open a browser and go to http://localhost:3000/.
 
 # Stopping the Rover
 ### Step 1: Stopping Executuion

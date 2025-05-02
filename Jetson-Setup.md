@@ -2,7 +2,8 @@
 ## Required Hardware
 - NVIDIA Jetson Orin NX
 - reComputer J401 Carrier Board
-- Heat sink/fan
+- NVME SSD ([Prev. used](https://www.amazon.com/Crucial-Plus-500GB-PCIe-5000MB/dp/B0B25NXWC7/ref=mp_s_a_1_1?crid=3A95NUXWRLOGT&keywords=Crucial%2BP3%2B500GB%2BPCIe%2BGen4%2B3D%2BNAND%2BNVMe%2BM.2%2BSSD&qid=1701750489&sprefix=crucial%2Bp3%2B500gb%2Bpcie%2Bgen4%2B3d%2Bnand%2Bnvme%2Bm.2%2Bssd%2Caps%2C126&sr=8-1&th=1))
+- Heat sink/fan ([Prev. used](https://www.mouser.com/ProductDetail/Advanced-Thermal-Solutions/ATS-NVP-3281-C2-R0?qs=Imq1NPwxi77Slpp%252B9ST1Gw%3D%3D&srsltid=AfmBOoqOixhhS5b64Tlt7qT3mMCOvHMzhBxT8WGijLQPIzzCctm298dB))
 - External Monitor
 - Mouse+Keyboard
 - HDMI Cable

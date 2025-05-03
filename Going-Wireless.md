@@ -1,4 +1,5 @@
-We are currently using the Bullet AC IP67 for wireless communication.
+We are currently using the Bullet AC IP67 (FCCID: SWX-BDBAC) for wireless communication.
+We are using these frequencies: 5240 (non-DFS), 5260 (DFS).
 
 Quick start guide: https://dl.ubnt.com/guides/bullet/BulletAC-IP67_QSG.pdf
 

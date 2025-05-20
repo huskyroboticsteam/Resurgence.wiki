@@ -17,6 +17,5 @@ How to set up a new Bullet:
 6. We have been using the 2.4 GHz band and output power of 21 dBm, but modify as necessary.
 
 Current IP Addresses:
-
-HuskyAntennaReceiver2025: 192.168.172.1
-HuskyAntennaSender2025:
+- HuskyAntennaReceiver2025: 192.168.172.1
+- HuskyAntennaSender2025:

@@ -12,8 +12,8 @@ How to set up a new Bullet:
 6. We have been using the 2.4 GHz band and output power of 21 dBm, but modify as necessary.
 
 Current Bullets:
-- HuskyAntennaReceiver2025: fe80::b961:d053:4fb2:88ea (F4E2C63E7DDB)
-- HuskyAntennaSender2025: fe80::7321:e74d:2823:f47e (F4E2C63E7BDE)
-- HuskyAntennaBackup2025: fe80::fd5f:8eb8:ee08:4ca1 (18E829784DB0)
+- HuskyAntennaReceiver2025: 192.168.172.155, fe80::b961:d053:4fb2:88ea (F4E2C63E7DDB)
+- HuskyAntennaSender2025: 192.168.172.155, fe80::7321:e74d:2823:f47e (F4E2C63E7BDE)
+- HuskyAntennaBackup2025: 192.168.172.155, fe80::fd5f:8eb8:ee08:4ca1 (18E829784DB0)
 
 Password: Laptop Password

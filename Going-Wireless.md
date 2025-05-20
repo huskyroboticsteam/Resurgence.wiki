@@ -12,6 +12,10 @@ How to set up a new Bullet:
 >
 > Password: huskerRubbot3
 
-4. Go to the **Wireless** section and set the _Antenna_ field to `Custom` and use 24 dBi.
-5. Set the receiver bullet to be an Access Point, leave the sender bullet as is
+4. Go to the **Wireless** section and set the receiver bullet to be an Access Point.
+5. Set the _Antenna_ field to `Dish` and use 24 dBi.
+6. We have been using the 2.4 GHz band and output power of 21 dBm, but modify as necessary.
 
+Current IP Addresses:
+HuskyAntennaReceiver2025: 192.168.172.1
+HuskyAntennaSender2025:

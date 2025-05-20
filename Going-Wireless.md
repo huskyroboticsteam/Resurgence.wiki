@@ -16,6 +16,9 @@ How to set up a new Bullet:
 5. Set the _Antenna_ field to `Dish` and use 24 dBi.
 6. We have been using the 2.4 GHz band and output power of 21 dBm, but modify as necessary.
 
-Current IP Addresses:
-- HuskyAntennaReceiver2025: 192.168.172.1
-- HuskyAntennaSender2025:
+Current Bullets:
+- HuskyAntennaReceiver2025
+- HuskyAntennaSender2025
+- HuskyAntennaBackup2025: 192.168.172.155, fe80::fd5f::8eb8::ee08::4ca1 (18E829784DB0)
+
+Password: Laptop Password

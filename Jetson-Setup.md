@@ -74,6 +74,9 @@ git clone git@github.com:huskyroboticsteam/scripts.git
 ```
 Follow the "Rover Setup" section of the `README`
 
+Used the following to install PyTorch onto Jetson Orin NX on Jeptack 6.1:
+`python3 -m pip install --no-cache https://developer.download.nvidia.cn/compute/redist/jp/v61/pytorch/torch-2.5.0a0+872d972e41.nv24.08.17622132-cp310-cp310-linux_aarch64.whl`
+
 # Jetson TX2 Configuration
 
 ## Required Hardware

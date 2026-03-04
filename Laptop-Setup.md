@@ -12,23 +12,21 @@ In order to connect to the rover, some ethernet settings should be changed. Go t
 
 In order to develop and push code from these laptops, credentials must be set up.
 
-Check if a default RSA key is set up:
+Check if a default key is set up:
 ```bash
-ls ~/.ssh/id_rsa
+ls ~/.ssh/
 ```
 
 If nothing shows up, generate a new one: (make sure to use an empty passphrase)
 ```bash
-ssh-keygen
-eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_rsa
+ssh-keygen -t ed25519 -C "uwrobots@uw.edu"
 ```
 
 Then, upload the public key to GitHub so that this computer can push:
 1. The Software lead should log into the huskyroboticsteam github using the team credentials
 2. Under `Settings > SSH and GPG keys`, click `New SSH key`
 3. Set the title to the name of this computer
-4. Run `cat ~/.ssh/id_rsa.pub`, and paste the output into the "Key" textbox
+4. Run `cat ~/.ssh/id_ed25519.pub`, and paste the output into the "Key" textbox
 5. Click "Add SSH key"
 
 ### Clone code
@@ -37,7 +35,7 @@ Then, upload the public key to GitHub so that this computer can push:
 2. Clone [the mission control codebase](https://github.com/huskyroboticsteam/mission-control) into the home directory and follow setup instructions. Make sure to clone using ssh!
 
 ### Installing Chromium
-The video streaming works best on Chromium. Install it using by running `sudo apt install chromium`. It has been tested on version 123.
+The video streaming works best on Chromium. Install it using by running `sudo apt-get install chromium-browser`. It has been tested on version 145.0.7632.116.
 
 ### Development scripts
 
